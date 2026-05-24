@@ -25,7 +25,16 @@ go.work
 go.work.sum
 
 # env file
+*.log
 .env
+/bin/
+/vendor/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
 
 # Editor/IDE
 # .idea/
